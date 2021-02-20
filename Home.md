@@ -11,3 +11,6 @@ All these customizations can be reloaded live, in-game.
 Only raw ingredients need be tagged, since the mod will traverse through crafting ingredients
 to discover a food's nutrients.
 
+[How to play](https://github.com/dannydjdk/Nutritional-Balance/wiki/How-to-Play)
+
+[How to customize](https://github.com/dannydjdk/Nutritional-Balance/wiki/Customization-and-Integration)
