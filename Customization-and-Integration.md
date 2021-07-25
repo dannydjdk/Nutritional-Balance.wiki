@@ -1,4 +1,4 @@
-By default, this mod supports vanilla foods, Simple Farming and Pam's Food Core with the 5 basic nutrients: Protein, Vegetables, Fruit, Carbs and Sugar. This mod list is likely to grow over time. It is **very** easy to add support for new mods.
+By default, this mod supports vanilla foods, Pam's HarvestCraft, Farmer's Delight, Simple Farming, Create, PneumaticCraft, MineColonies, Simply Tea, Tinkers Construct, Alex's Mobs, Inspirations, Quark, and AquaCulture 2 with the 5 basic nutrients: Protein, Vegetables, Fruit, Carbs and Sugar. This mod list is likely to grow over time. It is **very** easy to add support for new mods.
 
 ### Changing and Adding Nutrients
 Nutrients are defined by item tags which can be customized with Data Packs.
@@ -6,7 +6,7 @@ Items tagged with forge:nutrient/*nutrientname* will get the nutrient defined by
 In this way you can easily use data packs within your modpack or mod to add nutrients to foods and even create
 new nutrients.
 
-Alternatively, you can use the config file to simply add item ids (i.e."modname:itemname:)
+Alternatively, you can use the config file to simply add item ids (i.e."modname:itemname")
 and tags (i.e. "#forge:tag") to the predefined nutrients.
 
 **Keep in mind that only raw ingredients need be tagged.** Nutritional Balance will traverse through crafting
