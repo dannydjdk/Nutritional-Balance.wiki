@@ -1,4 +1,4 @@
-By default, this mod supports vanilla foods, Pam's HarvestCraft, Farmer's Delight, Simple Farming, Create, PneumaticCraft, MineColonies, Simply Tea, Tinkers Construct, Alex's Mobs, Inspirations, Quark, and AquaCulture 2 with the 5 basic nutrients: Protein, Vegetables, Fruit, Carbs and Sugar. This mod list is likely to grow over time. It is **very** easy to add support for new mods.
+By default, this mod supports vanilla foods, Pam's HarvestCraft, Farmer's Delight, Simple Farming, Create, PneumaticCraft, MineColonies, Simply Tea, Tinkers Construct, Alex's Mobs, Inspirations, Quark, AquaCulture 2, Vanilla Cookbook, Environmental, Atmospheric, and Upgrade Aquatic with the 5 basic nutrients: Protein, Vegetables, Fruit, Carbs and Sugar. This mod list is likely to grow over time. It is **very** easy to add support for new mods.
 
 ### Changing and Adding Nutrients
 Nutrients are defined by item tags which can be customized with Data Packs.
