@@ -32,12 +32,20 @@ which allow data packs to be applied to entire Minecraft instances.
 
 ### Adjusting Levels
 
-All levels can be adjusted in the server config file.
+All levels can be adjusted in the server config file (see note below about server config files).
 You can change the target, upper and lower limits, initial value, increment rate, decay rate,
 and which nutrients are "non-essential" and which are "always good".
 The config file is well documented, and it should be pretty easy to figure out how to get the balance that you want.
 
-#### A note about config files
+### Buffs and Debuffs
+
+There are 6 different possible buffs/debuffs that can be applied to the player: max health, knockback resistance, attack damage, mining speed (attack speed), movement speed and knockback. You can set the value for each of these attributes for each of the 3 nutritional statuses: nourished, malnourished and engorged. By default, only a few of these are actually used, and the others are set to 0. You can change these all in the server config file (see note below about server config files).
+
+You can run the `/reload` command in-game to apply new settings. If the player already has an effect applied, you will need to run `/nutritionalbalance reset_player_effects` for the new settings to apply to the player.
+
+For testing, you can set player nutrients using `/nutritionalbalance set_nutrient <nutrient> <value>`. This command is only available if cheats are enabled or to players with server op permissions.
+
+### A note about config files
 
 In 1.16.*, server side configs are stored inside the world file in a folder called serverConfig.
 You will not find this config file until you create a world.
