@@ -47,7 +47,7 @@ For testing, you can set player nutrients using `/nutritionalbalance set_nutrien
 
 ### A note about config files
 
-In 1.16.*, server side configs are stored inside the world file in a folder called serverConfig.
+Beginning with Minecraft 1.16, server side configs are stored inside the world file in a folder called serverConfig.
 You will not find this config file until you create a world.
 If you want your config changes to apply to all worlds in a pack, you need to copy it from the
-world/serverConfig folder to the defaultconfigs folder at the Minecraft instance root.
+world/serverConfig folder to the defaultconfigs folder at the Minecraft instance root. It will then apply to any new words created after that point. For any preexisting worlds, you'll need to update configs in the world/serverConfig folder.
