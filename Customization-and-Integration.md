@@ -51,3 +51,4 @@ Beginning with Minecraft 1.16 up until Minecraft 1.20.*, server side configs wer
 You will not find this config file until you create a world.
 If you want your config changes to apply to all worlds in a pack, you need to copy it from the
 world/serverConfig folder to the defaultconfigs folder at the Minecraft instance root. It will then apply to any new words created after that point. For any preexisting worlds, you'll need to update configs in the world/serverConfig folder.
+From 1.21.* on, server configs have returned to the root config folder, and the serverConfig folder within the world is now just use to override pack server configs for a world.
