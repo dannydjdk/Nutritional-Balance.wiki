@@ -26,7 +26,8 @@ You will then need to add localization text for "nutritionalbalance.nutrient.dai
 To learn more about data packs, see the [Data Packs](https://minecraft.gamepedia.com/Data_Pack) page on the official Minecraft Wiki.
 
 Normally, data packs can only be applied to individual worlds. But, there are several mods, such as
-[Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader) and
+[Universal Data Pack](https://www.curseforge.com/minecraft/mc-mods/universal-data-pack), 
+[Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader) or
 [Global Data & Resource Packs](https://www.curseforge.com/minecraft/mc-mods/drp-global-datapack)
 which allow data packs to be applied to entire Minecraft instances.
 
